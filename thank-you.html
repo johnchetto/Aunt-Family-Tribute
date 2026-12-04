@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Asante Sana · Wall of Gratitude</title>
+<meta name="description" content="A wall of gratitude for Aunt Loise, Chelestino, and the whole family." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+<style>
+  .gratitude-wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+  }
+  .gratitude-card {
+    background: linear-gradient(160deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .01));
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: var(--radius);
+    padding: 30px;
+    position: relative;
+    transition: transform 0.4s, border-color 0.4s, box-shadow 0.4s;
+  }
+  .gratitude-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(212, 175, 55, 0.6);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  }
+  .gratitude-card::before {
+    content: '“';
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-family: var(--serif);
+    font-size: 4rem;
+    color: rgba(212, 175, 55, 0.15);
+    line-height: 1;
+  }
+  .gratitude-card h3 {
+    color: var(--gold-soft);
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .gratitude-card p {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+  }
+  .asante-title {
+    font-family: var(--script);
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--gold);
+    margin: 0 0 10px;
+  }
+</style>
+</head>
+<body data-page="gratitude">
+
+  <div class="progress-bar"><span id="progress"></span></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">JN</span>
+      <span class="brand-text">John Ndegwa <em>Macharia</em></span>
+    </a>
+    <nav>
+      <a href="index.html">Tribute Page</a>
+      <a href="letter.html">The Letter</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="thank-you.html" style="color: var(--gold-soft);">Gratitude</a>
+      <a href="certificate.html" class="nav-cta" style="background: transparent; border: 1px solid var(--gold); color: var(--gold-soft) !important;">🏆 Certificate</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="min-height: 40vh; padding-bottom: 20px;">
+      <p class="eyebrow reveal">A Wall of Appreciation</p>
+      <h1 class="asante-title reveal">Asante Sana</h1>
+      <p class="hero-sub reveal">
+        Thank you for every little thing you have done. Here is a wall of gratitude 
+        for the memories, the lessons, and the love.
+      </p>
+    </section>
+
+    <section class="section" style="padding-top: 20px;">
+      <div class="wrap">
+        
+        <div class="gratitude-wall">
+          
+          <div class="gratitude-card reveal">
+            <h3>For the Open Doors</h3>
+            <p>Thank you for always making room for me. Your home was never just a house; it was a sanctuary where I always felt safe and welcome.</p>
+          </div>
+
+          <div class="gratitude-card reveal">
+            <h3>For the Delicious Meals</h3>
+            <p>No one cooks quite like family. Thank you for the shared meals, the laughter around the table, and for making sure I never went hungry.</p>
+          </div>
+
+          <div class="gratitude-card reveal">
+            <h3>For the Wise Counsel</h3>
+            <p>Aunt Loise, your words of wisdom guided me through some of my most confusing days. Thank you for being a listening ear and a guiding light.</p>
+          </div>
+
+          <div class="gratitude-card reveal">
+            <h3>For the Laughter</h3>
+            <p>Chelestino, thank you for the jokes, the long talks, and the brotherhood. You kept my spirits high even when school was stressful.</p>
+          </div>
+
+          <div class="gratitude-card reveal">
+            <h3>For the Prayers</h3>
+            <p>Thank you for covering me in prayer. Knowing that you were always interceding for my success gave me a peace that surpasses all understanding.</p>
+          </div>
+
+          <div class="gratitude-card reveal">
+            <h3>For Being My Family</h3>
+            <p>They say blood is thicker than water, but your love proved that family is defined by the heart. Thank you for being my second family.</p>
+          </div>
+
+        </div>
+
+        <div class="center reveal" style="margin-top: 60px;">
+          <p class="lead" style="font-family: var(--serif); font-style: italic; color: var(--gold-soft);">
+            “I will never be able to repay the kindness you have shown me, but I promise to pay it forward.”
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap center">
+      <p class="footer-name">Aunt Loise, Chelestino & Family</p>
+      <p class="footer-sub">Asante Sana for everything.</p>
+      <p class="footer-copy">© <span id="year"></span> · Built with love.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
