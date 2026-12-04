@@ -1,5 +1,5 @@
 /* ============================================================
-   ZETECH — John Ndegwa Macharia · Journey & Gratitude
+   ZETECH — John Ndegwa Macharia · style.css
    Theme: Gold & Navy · Fonts: Playfair Display, Inter, Great Vibes
    ============================================================ */
 
@@ -452,7 +452,7 @@ h3 { font-size: 1.25rem; margin: 0 0 10px; }
 .footer-copy { margin: 0; font-size: .8rem; color: var(--ink-faint); }
 
 /* ============================================================
-   13. GRATITUDE PAGE STYLES  (gratitude.html)
+   13. GRATITUDE PAGE STYLES  (letter.html)
    ============================================================ */
 .gratitude-hero { min-height: 88vh; }
 .gratitude-hero h1 { font-size: clamp(2.2rem, 5.6vw, 4.2rem); }
