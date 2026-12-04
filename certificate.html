@@ -11,8 +11,11 @@
   body { background: var(--navy-900); overflow-x: hidden; }
   .cert-page { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 120px 20px 80px; background: radial-gradient(circle at center, #101a35 0%, #070c1d 100%); }
   .cert-actions { margin-bottom: 30px; display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; z-index: 10; }
-  .certificate-wrapper { position: relative; width: 100%; max-width: 1000px; aspect-ratio: 1.414 / 1; background: #fdfbf7; padding: 20px; border-radius: 4px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(212, 175, 55, 0.3); display: flex; }
-  .cert-border-outer { flex: 1; border: 4px solid #d4af37; padding: 8px; position: relative; }
+  
+  /* THE HEIGHT FIX IS HERE */
+  .certificate-wrapper { position: relative; width: 100%; max-width: 1000px; aspect-ratio: auto; min-height: 650px; background: #fdfbf7; padding: 20px; border-radius: 4px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(212, 175, 55, 0.3); display: flex; }
+  
+  .cert-border-outer { flex: 1; border: 4px solid #d4af37; padding: 8px; position: relative; display: flex; }
   .cert-border-inner { flex: 1; border: 2px solid #101a35; padding: 40px 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; position: relative; background: radial-gradient(circle at center, rgba(255,255,255,0.8) 0%, rgba(253,251,247,0) 100%); }
   .corner { position: absolute; width: 60px; height: 60px; border: 2px solid #d4af37; }
   .corner-tl { top: 10px; left: 10px; border-right: none; border-bottom: none; }
@@ -39,6 +42,7 @@
   .cert-seal::before { content: ''; position: absolute; inset: -5px; border-radius: 50%; background: repeating-conic-gradient(#bf953f 0 5deg, transparent 5deg 10deg); z-index: -1; }
   .cert-seal span { font-family: var(--serif); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; line-height: 1.2; text-align: center; font-weight: 700; text-shadow: 0 1px 2px rgba(0,0,0,0.4); }
   .cert-seal .seal-year { font-size: 1.2rem; margin-top: 2px; letter-spacing: 0.05em; }
+  
   @media print {
     body { background: #fff; margin: 0; padding: 0; overflow: visible; }
     .nav, .cert-actions, #stars, .progress-bar { display: none !important; }
@@ -46,8 +50,9 @@
     .certificate-wrapper { box-shadow: none; max-width: 100%; width: 100%; aspect-ratio: auto; height: 100vh; border-radius: 0; padding: 10px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .cert-border-inner { padding: 20px 40px; background: none; }
   }
+  
   @media (max-width: 900px) {
-    .certificate-wrapper { aspect-ratio: auto; }
+    .certificate-wrapper { aspect-ratio: auto; min-height: auto; }
     .cert-border-inner { padding: 30px 20px; }
     .cert-footer { flex-direction: column; align-items: center; gap: 30px; margin-top: 40px; }
     .cert-seal-wrapper { order: -1; margin-bottom: 0; }
